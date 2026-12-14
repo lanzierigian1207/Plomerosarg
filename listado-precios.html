@@ -136,6 +136,38 @@
       border-top: 1px solid var(--stroke);
     }
 
+    .price-category summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      cursor: pointer;
+      list-style: none;
+    }
+
+    .price-category summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .price-category summary::after {
+      content: "−";
+      flex: 0 0 auto;
+      color: var(--blue-700);
+      font-size: 1.6rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .price-category:not([open]) summary::after {
+      content: "+";
+    }
+
+    .price-category summary:focus-visible {
+      outline: 3px solid #76a9fa;
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+
     .price-category h2 {
       color: var(--blue-900);
       font-size: clamp(1.25rem, 3vw, 1.65rem);
@@ -170,22 +202,22 @@
         <h1>Listado de Precios</h1>
         <p>Ac&aacute; encontr&aacute;s los precios recomendados para diciembre de 2026.</p>
         <div class="prices-gallery">
-          <section class="price-category" aria-labelledby="plomeria-title">
-            <h2 id="plomeria-title">Plomer&iacute;a</h2>
+          <details class="price-category" open>
+            <summary><h2>Plomer&iacute;a</h2></summary>
             <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM.jpeg" alt="Precios sugeridos de Plomer&iacute;a para diciembre de 2026, p&aacute;gina 1 de 2">
             <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM%20(1).jpeg" alt="Precios sugeridos de Plomer&iacute;a para diciembre de 2026, p&aacute;gina 2 de 2">
-          </section>
+          </details>
 
-          <section class="price-category" aria-labelledby="gas-title">
-            <h2 id="gas-title">Gas</h2>
+          <details class="price-category" open>
+            <summary><h2>Gas</h2></summary>
             <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM%20(2).jpeg" alt="Precios sugeridos de Gas para diciembre de 2026, p&aacute;gina 1 de 2">
             <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.32%20PM.jpeg" alt="Precios sugeridos de Gas para diciembre de 2026, p&aacute;gina 2 de 2">
-          </section>
+          </details>
 
-          <section class="price-category" aria-labelledby="calefaccion-title">
-            <h2 id="calefaccion-title">Calefacci&oacute;n</h2>
+          <details class="price-category" open>
+            <summary><h2>Calefacci&oacute;n</h2></summary>
             <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.32%20PM%20(1).jpeg" alt="Precios sugeridos de Calefacci&oacute;n para diciembre de 2026, p&aacute;gina 1 de 1">
-          </section>
+          </details>
         </div>
       </section>
     </div>
