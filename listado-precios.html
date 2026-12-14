@@ -126,7 +126,20 @@
     .prices-gallery {
       margin-top: 1rem;
       display: grid;
+      gap: 1.5rem;
+    }
+
+    .price-category {
+      display: grid;
       gap: 0.9rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid var(--stroke);
+    }
+
+    .price-category h2 {
+      color: var(--blue-900);
+      font-size: clamp(1.25rem, 3vw, 1.65rem);
+      line-height: 1.1;
     }
 
     .price-image {
@@ -155,10 +168,24 @@
     <div class="container">
       <section class="panel">
         <h1>Listado de Precios</h1>
-        <p>Ac&aacute; encontr&aacute;s los precios recomendados para agosto de 2026.</p>
+        <p>Ac&aacute; encontr&aacute;s los precios recomendados para diciembre de 2026.</p>
         <div class="prices-gallery">
-          <img class="price-image" src="/Prueba_2/assets/preciosAgos..jpg" alt="Listado de precios recomendado agosto 2026 - p&aacute;gina 1">
-          <img class="price-image" src="/Prueba_2/assets/Preciosagos2..jpg" alt="Listado de precios recomendado agosto 2026 - p&aacute;gina 2">
+          <section class="price-category" aria-labelledby="plomeria-title">
+            <h2 id="plomeria-title">Plomer&iacute;a</h2>
+            <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM.jpeg" alt="Precios sugeridos de Plomer&iacute;a para diciembre de 2026, p&aacute;gina 1 de 2">
+            <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM%20(1).jpeg" alt="Precios sugeridos de Plomer&iacute;a para diciembre de 2026, p&aacute;gina 2 de 2">
+          </section>
+
+          <section class="price-category" aria-labelledby="gas-title">
+            <h2 id="gas-title">Gas</h2>
+            <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM%20(2).jpeg" alt="Precios sugeridos de Gas para diciembre de 2026, p&aacute;gina 1 de 2">
+            <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.32%20PM.jpeg" alt="Precios sugeridos de Gas para diciembre de 2026, p&aacute;gina 2 de 2">
+          </section>
+
+          <section class="price-category" aria-labelledby="calefaccion-title">
+            <h2 id="calefaccion-title">Calefacci&oacute;n</h2>
+            <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.32%20PM%20(1).jpeg" alt="Precios sugeridos de Calefacci&oacute;n para diciembre de 2026, p&aacute;gina 1 de 1">
+          </section>
         </div>
       </section>
     </div>
