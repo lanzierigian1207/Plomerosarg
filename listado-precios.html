@@ -181,6 +181,96 @@
       box-shadow: 0 14px 24px rgba(5, 42, 97, 0.16);
       display: block;
     }
+
+    .price-figure {
+      display: grid;
+      gap: 0.55rem;
+    }
+
+    .price-image-button {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      border-radius: 12px;
+      background: transparent;
+      cursor: zoom-in;
+    }
+
+    .price-image-button:focus-visible,
+    .download-btn:focus-visible,
+    .viewer-close:focus-visible {
+      outline: 3px solid #76a9fa;
+      outline-offset: 4px;
+    }
+
+    .price-actions,
+    .viewer-actions,
+    .viewer-head {
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .download-btn,
+    .viewer-close {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.5rem;
+      padding: 0.5rem 0.9rem;
+      border: 1px solid #c7daf3;
+      border-radius: 8px;
+      color: var(--blue-900);
+      background: #fff;
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .image-viewer {
+      width: min(96vw, 1100px);
+      max-width: 96vw;
+      max-height: 96dvh;
+      margin: auto;
+      padding: 1rem;
+      border: 0;
+      border-radius: 14px;
+      background: #fff;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.4);
+    }
+
+    .image-viewer::backdrop {
+      background: rgba(4, 16, 34, 0.84);
+    }
+
+    .image-viewer[open] {
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .viewer-image {
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      max-height: calc(96dvh - 7rem);
+      margin-inline: auto;
+      object-fit: contain;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
   </style>
 </head>
 <body>
@@ -204,24 +294,95 @@
         <div class="prices-gallery">
           <details class="price-category" open>
             <summary><h2>Plomer&iacute;a</h2></summary>
-            <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM.jpeg" alt="Precios sugeridos de Plomer&iacute;a para diciembre de 2026, p&aacute;gina 1 de 2">
-            <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM%20(1).jpeg" alt="Precios sugeridos de Plomer&iacute;a para diciembre de 2026, p&aacute;gina 2 de 2">
+            <figure class="price-figure">
+              <button class="price-image-button" type="button" data-download="precios-plomeria-diciembre-2026-pagina-1.jpeg" aria-label="Ampliar Plomer&iacute;a, p&aacute;gina 1 de 2">
+                <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM.jpeg" alt="Precios sugeridos de Plomer&iacute;a para diciembre de 2026, p&aacute;gina 1 de 2">
+              </button>
+              <figcaption class="price-actions">
+                <a class="download-btn" href="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM.jpeg" download="precios-plomeria-diciembre-2026-pagina-1.jpeg">Descargar imagen</a>
+              </figcaption>
+            </figure>
+            <figure class="price-figure">
+              <button class="price-image-button" type="button" data-download="precios-plomeria-diciembre-2026-pagina-2.jpeg" aria-label="Ampliar Plomer&iacute;a, p&aacute;gina 2 de 2">
+                <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM%20(1).jpeg" alt="Precios sugeridos de Plomer&iacute;a para diciembre de 2026, p&aacute;gina 2 de 2">
+              </button>
+              <figcaption class="price-actions">
+                <a class="download-btn" href="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM%20(1).jpeg" download="precios-plomeria-diciembre-2026-pagina-2.jpeg">Descargar imagen</a>
+              </figcaption>
+            </figure>
           </details>
 
           <details class="price-category" open>
             <summary><h2>Gas</h2></summary>
-            <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM%20(2).jpeg" alt="Precios sugeridos de Gas para diciembre de 2026, p&aacute;gina 1 de 2">
-            <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.32%20PM.jpeg" alt="Precios sugeridos de Gas para diciembre de 2026, p&aacute;gina 2 de 2">
+            <figure class="price-figure">
+              <button class="price-image-button" type="button" data-download="precios-gas-diciembre-2026-pagina-1.jpeg" aria-label="Ampliar Gas, p&aacute;gina 1 de 2">
+                <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM%20(2).jpeg" alt="Precios sugeridos de Gas para diciembre de 2026, p&aacute;gina 1 de 2">
+              </button>
+              <figcaption class="price-actions">
+                <a class="download-btn" href="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.31%20PM%20(2).jpeg" download="precios-gas-diciembre-2026-pagina-1.jpeg">Descargar imagen</a>
+              </figcaption>
+            </figure>
+            <figure class="price-figure">
+              <button class="price-image-button" type="button" data-download="precios-gas-diciembre-2026-pagina-2.jpeg" aria-label="Ampliar Gas, p&aacute;gina 2 de 2">
+                <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.32%20PM.jpeg" alt="Precios sugeridos de Gas para diciembre de 2026, p&aacute;gina 2 de 2">
+              </button>
+              <figcaption class="price-actions">
+                <a class="download-btn" href="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.32%20PM.jpeg" download="precios-gas-diciembre-2026-pagina-2.jpeg">Descargar imagen</a>
+              </figcaption>
+            </figure>
           </details>
 
           <details class="price-category" open>
             <summary><h2>Calefacci&oacute;n</h2></summary>
-            <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.32%20PM%20(1).jpeg" alt="Precios sugeridos de Calefacci&oacute;n para diciembre de 2026, p&aacute;gina 1 de 1">
+            <figure class="price-figure">
+              <button class="price-image-button" type="button" data-download="precios-calefaccion-diciembre-2026-pagina-1.jpeg" aria-label="Ampliar Calefacci&oacute;n, p&aacute;gina 1 de 1">
+                <img class="price-image" src="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.32%20PM%20(1).jpeg" alt="Precios sugeridos de Calefacci&oacute;n para diciembre de 2026, p&aacute;gina 1 de 1">
+              </button>
+              <figcaption class="price-actions">
+                <a class="download-btn" href="/Prueba_2/assets/WhatsApp%20Image%202026-12-14%20at%206.37.32%20PM%20(1).jpeg" download="precios-calefaccion-diciembre-2026-pagina-1.jpeg">Descargar imagen</a>
+              </figcaption>
+            </figure>
           </details>
         </div>
       </section>
     </div>
   </main>
+
+  <dialog class="image-viewer" id="price-viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head">
+      <h2 class="sr-only" id="viewer-title">Imagen de precios ampliada</h2>
+      <button class="viewer-close" id="viewer-close" type="button">Cerrar</button>
+    </div>
+    <img class="viewer-image" id="viewer-image" alt="">
+    <div class="viewer-actions">
+      <a class="download-btn" id="viewer-download" href="#" download>Descargar imagen</a>
+    </div>
+  </dialog>
+
+  <script>
+    const priceViewer = document.querySelector("#price-viewer");
+    const viewerImage = document.querySelector("#viewer-image");
+    const viewerDownload = document.querySelector("#viewer-download");
+
+    document.querySelectorAll(".price-image-button").forEach((button) => {
+      button.addEventListener("click", () => {
+        const image = button.querySelector("img");
+        viewerImage.src = image.src;
+        viewerImage.alt = image.alt;
+        viewerDownload.href = image.src;
+        viewerDownload.download = button.dataset.download;
+        priceViewer.showModal();
+      });
+    });
+
+    document.querySelector("#viewer-close").addEventListener("click", () => {
+      priceViewer.close();
+    });
+
+    priceViewer.addEventListener("click", (event) => {
+      if (event.target === priceViewer) priceViewer.close();
+    });
+  </script>
 </body>
 </html>
 
